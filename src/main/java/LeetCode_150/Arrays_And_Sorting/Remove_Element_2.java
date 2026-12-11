@@ -17,6 +17,17 @@ public class Remove_Element_2 {
 class Remove_Element_2_Solution {
     public int removeElement(int[] nums, int val) {
 
+        /* int startIndex = 0;
+
+        for (int currentIndex = 0; currentIndex < nums.length; currentIndex++) {
+            if (nums[currentIndex] != val) {
+                nums[startIndex] = nums[currentIndex];
+                startIndex++;
+            }
+        }
+
+        return startIndex;*/
+
         int n = nums.length;
         int startIndex = 0;
         int currentIndex = 0;
